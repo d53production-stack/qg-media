@@ -468,11 +468,11 @@
         }
       ],
       "caption": "One floor can break. Two make a net.\n\nTwo positives stacked on the same side of spot: below price it's a double floor, above it's a double ceiling. Watch both as price tests them. A floor that shrinks on each test is likely to give.\nSave this.\n\nGet 50% off QuantGeeks with code: QUANT. Link in bio.\n\nNot investment advice.\n\n#GEX #GammaExposure #OptionsTrading #SPX #DayTrading #QuantGeeks",
-      "status": "queued",
+      "status": "posted",
       "buffer_post_id": "6b0c498bfdca5b4894df59c9",
       "queued_at": "2026-11-29",
       "due_at": "2026-11-30T06:41:00-08:00",
-      "posted_at": null
+      "posted_at": "2026-11-30T14:41:00.000Z"
     },
     {
       "slug": "09-voids",
@@ -507,10 +507,10 @@
         }
       ],
       "caption": "No floor isn't a forecast.\n\nA void is a run of strikes with nothing of size. It carries no direction, it just means price can move fast once it's in. And a small positive sitting in the path is part of the void, not a target.\nVoids set the speed, not the direction.\n\nGet 50% off QuantGeeks with code: QUANT. Link in bio.\n\nNot investment advice.\n\n#GEX #OptionsFlow #0DTE #SPX #TradingEducation #QuantGeeks",
-      "status": "ready",
-      "buffer_post_id": null,
-      "queued_at": null,
-      "due_at": null,
+      "status": "queued",
+      "buffer_post_id": "6b0d9b33e2c26961e19b018e",
+      "queued_at": "2026-11-30",
+      "due_at": "2026-12-01T06:40:00-08:00",
       "posted_at": null
     },
     {
