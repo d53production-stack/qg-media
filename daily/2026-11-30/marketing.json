@@ -1,0 +1,30 @@
+{
+ "day": "2026-11-30",
+ "clips": [
+  {
+   "id": "01_miss",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-11-30/01_miss.mp4",
+   "name": "SPX Bull Read Missed at 09.32, 41 Points the Other Way - Nov 30.mp4"
+  },
+  {
+   "id": "02_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-11-30/02_call.mp4",
+   "name": "SPX Bear Call at 10.00, 34 Points Lower - Nov 30.mp4"
+  },
+  {
+   "id": "04_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-11-30/04_call.mp4",
+   "name": "SPX Holds the 7350 Hub at 14.00, 13 Points Higher - Nov 30.mp4"
+  },
+  {
+   "id": "06_close",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-11-30/06_close.mp4",
+   "name": "SPX Clears the 7355 Wall at 15.30, 15 Points Higher - Nov 30.mp4"
+  },
+  {
+   "id": "07_close",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-11-30/07_close.mp4",
+   "name": "SPX Breaks the 7360 Hub Into the Bell, 34 Points Lower - Nov 30.mp4"
+  }
+ ]
+}
