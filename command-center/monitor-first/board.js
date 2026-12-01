@@ -29,8 +29,8 @@ function boardRows(){
     if(LB.state==="live"){
       const s=M.postingSummary(LB.posts,now.key,nowMs);
       const ch=Object.keys(BOARD_AB).map(c=>`${BOARD_AB[c]} ${s.byCh[c]?s.byCh[c].sent+"/"+s.byCh[c].total:"0"}`).join(" · ");
-      rows.push({key:"posting",label:"Posting",word:s.word,detail:s.total?`${ch}${s.failed?` · ${s.failed} failed`:""}${s.late?` · ${s.late} did not go out`:""}${s.next?` · next ${clockT(s.next)}`:""}`:"Nothing in Buffer for today yet"});
-    }else rows.push({key:"posting",label:"Posting",word:"unknown",detail:LB.state==="loading"?"Checking Buffer":LIVE.mcp===false?"Live data only works inside claude.ai":"Buffer not read"+(LB.err?" ("+LB.err+")":"")});
+      rows.push({key:"posting",label:"Posting",tab:"calendar",word:s.word,detail:s.total?`${ch}${s.failed?` · ${s.failed} failed`:""}${s.late?` · ${s.late} did not go out`:""}${s.next?` · next ${clockT(s.next)}`:""}`:"Nothing in Buffer for today yet"});
+    }else rows.push({key:"posting",label:"Posting",tab:"calendar",word:"unknown",detail:LB.state==="loading"?"Checking Buffer":LIVE.mcp===false?"Live data only works inside claude.ai":"Buffer not read"+(LB.err?" ("+LB.err+")":"")});
   }
   {const k=S._clip;rows.push({key:"clips",label:"Chart clips",word:k?k.word:"unknown",detail:k?k.head:"Clip tracker not loaded"})}
   {const k=S._stu;rows.push({key:"studios",label:"Studios",word:k?k.word:"unknown",detail:k?k.detail:S.sready?"No studio has reported yet":"Loading"})}
@@ -56,7 +56,9 @@ function boardAlerts(rows){
   if(S.briefsReady){const b=briefShown(),n=b&&b.day>=addDays(now.key,-1)?briefOpenSugs(b).length:0;if(n)out.push({text:`Brief: ${n} suggestion${n>1?"s":""} to confirm`,card:"brief",info:true})}
   return out;
 }
-function cardOpen(k,word){return gOpen("card:"+k,word==="failed")}
+// the daily machines (chart clipper, recap recorder) stay open: their progress is what Matt comes to see
+const CARD_OPEN={clips:1,air:1};
+function cardOpen(k,word){return gOpen("card:"+k,!!CARD_OPEN[k]||word==="failed")}
 function renderBoard(){
   if(!$("board"))return;
   const rows=S._board||boardRows();

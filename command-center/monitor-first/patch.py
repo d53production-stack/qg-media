@@ -50,7 +50,7 @@ rep('''      <div id="brief"></div>
       <div id="studios"></div>
 ''', '''      <div class="board" id="board" aria-label="Status board">
         <div id="br-brief"></div><div class="bcard" id="bc-brief" hidden><div id="brief"></div></div>
-        <div id="br-posting"></div><div class="bcard" id="bc-posting" hidden><div class="bstrip" id="bstrip" hidden></div></div>
+        <div id="br-posting"></div>
         <div id="br-clips"></div><div class="bcard" id="bc-clips" hidden><div id="clipcard"></div></div>
         <div id="br-studios"></div><div class="bcard" id="bc-studios" hidden><div id="studios"></div></div>
         <div id="br-air"></div><div class="bcard" id="bc-air" hidden><div id="air"></div></div>
@@ -60,6 +60,11 @@ rep('''      <div id="brief"></div>
 rep('''      <div id="glance"></div>
       <div class="bstrip" id="bstrip" hidden></div>
 ''', '''      <div id="glance" hidden></div>
+''')
+# the day's full post list lives on the Calendar page, not on Today
+rep('''    <section class="view" id="view-calendar" aria-labelledby="tab-calendar" hidden>
+''', '''    <section class="view" id="view-calendar" aria-labelledby="tab-calendar" hidden>
+      <div class="bstrip" id="bstrip" hidden></div>
 ''')
 rep('''        <summary>MORE <span>Reminders · New playbook · Tools</span></summary>
         <div class="morebody">

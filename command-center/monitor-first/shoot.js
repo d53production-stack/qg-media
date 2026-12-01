@@ -64,7 +64,7 @@ function shim(F) {
     if (dump.writes.length) { bad++; console.log('FAIL: page wrote on load', dump.writes) }
     await page.screenshot({ path: `${outDir}/today-${dev}-${TAG}.png`, fullPage: true });
     // open every board card: each must fold out, and stay open across a redraw
-    const cards = await page.locator('#board .brd[data-act="bcard"]').count();
+    const cards = await page.locator(`#board .brd[data-act="bcard"]`).count(); console.log(dev, "open by default", await page.locator(`#board .brd[aria-expanded="true"]`).evaluateAll(a => a.map(b => b.dataset.card)));
     for (let i = 0; i < cards; i++) { const b = page.locator(`#board .brd[data-act="bcard"]`).nth(i); if (await b.getAttribute("aria-expanded") !== "true") await b.click() }
     await page.waitForTimeout(300);
     const openN = await page.locator('#board .brd[aria-expanded="true"]').count();
