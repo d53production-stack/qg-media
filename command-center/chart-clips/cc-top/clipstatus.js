@@ -56,12 +56,15 @@ function channelWord(clip,ch,ctx){
   const p=clip.posts[ch];
   if(p)return postWord(p);
   if(!sentToBuffer(clip))return "unknown";
+  // the clipper finished clean and queued this clip on other channels only: a planned skip here, not a miss
+  if(ctx.skipOk&&clip.report&&Object.keys(clip.report.posts||{}).length>0)return "skipped";
   return Date.parse(ctx.now)<=closeOf(ctx)?"pending":"failed";
 }
 function channelSummary(clips,ch,ctx){
-  const s={total:(clips||[]).length,count:0,confirmed:0,pending:0,failed:0,unknown:0,word:"unknown"};
+  const s={total:(clips||[]).length,count:0,confirmed:0,pending:0,failed:0,unknown:0,skipped:0,word:"unknown"};
   let missing=0;
-  for(const c of clips){if(!c.posts[ch]){if(c.report&&sentToBuffer(c))missing++;continue}s.count++;s[postWord(c.posts[ch])]++}
+  for(const c of clips){if(!c.posts[ch]){if(c.report&&sentToBuffer(c)){if(ctx.skipOk&&Object.keys(c.report.posts||{}).length>0)s.skipped++;else missing++}continue}s.count++;s[postWord(c.posts[ch])]++}
+  s.total-=s.skipped;s.none=!s.count&&!missing&&s.skipped>0;
   if(ctx.buffer!=="live"){s.word="unknown";return s}
   const open=Date.parse(ctx.now)<=closeOf(ctx);
   s.missing=missing;

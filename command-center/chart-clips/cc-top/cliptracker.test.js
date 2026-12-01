@@ -86,8 +86,30 @@ test("clip rows list each clip by post time with a word per channel", ()=>{
   const posts=[P({id:"t1",status:"sent",dueAt:"2026-11-11T23:00:00Z"}),P({id:"t2",status:"error",dueAt:"2026-11-12T02:28:00Z"})];
   const d=T.dayStatus(posts,run,"2026-11-11","2026-11-12T03:00:00Z","live");
   assert.deepEqual(d.rows.map(r=>r.title),["First","Second"]);
-  assert.deepEqual(d.rows[0].words,{tiktok:"confirmed",instagram:"pending",youtube:"pending"});  // 10 PM ET: room still open
+  assert.deepEqual(d.rows[0].words,{tiktok:"confirmed",instagram:"skipped",youtube:"skipped"});  // the run finished clean and sent this clip to TikTok only
   assert.equal(d.rows[1].words.tiktok,"failed");
   assert.equal(d.rows[1].grade,"READ GRADED: HIT");
   assert.equal(d.word,"failed");
+});
+
+test("a clean finished run that left a channel out is a planned skip, not a failure", ()=>{
+  const clips=[{id:"a",title:"A",dueAt:"2026-11-25T18:00:00-05:00",posts:{tiktok:"t1",youtube:"y1"}},{id:"b",title:"B",dueAt:"2026-11-25T19:00:00-05:00",posts:{tiktok:"t2"}}];
+  const posts=[P({id:"t1",status:"sent",dueAt:"2026-11-25T23:00:00Z"}),P({id:"t2",status:"sent",dueAt:"2026-11-26T00:00:00Z"}),P({id:"y1",channel:"youtube",status:"sent",dueAt:"2026-11-25T23:00:00Z"})];
+  const now="2026-11-27T15:00:00Z";
+  const ok=T.dayStatus(posts,{status:"done",message:"",clips},"2026-11-25",now,"live");
+  const yt=ok.channels.find(c=>c.ch==="youtube"),ig=ok.channels.find(c=>c.ch==="instagram");
+  assert.equal(yt.word,"confirmed");assert.equal(yt.skipped,1);assert.equal(yt.total,1);
+  assert.equal(ig.none,true);            // nothing was meant for Instagram
+  assert.equal(ok.word,"confirmed");     // a channel with nothing planned does not drag the day down
+  // the run said something went wrong (queue full): the same gap is a miss
+  const bad=T.dayStatus(posts,{status:"done",message:"Instagram missed all clips: its Buffer queue was full.",clips},"2026-11-25",now,"live");
+  assert.equal(bad.word,"failed");
+  assert.equal(bad.channels.find(c=>c.ch==="instagram").none,false);
+});
+test("the card stays on the last trading day until 9:30 AM ET", ()=>{
+  assert.equal(T.clipDay("2026-12-01T05:15:00Z"),"2026-11-30");  // Tue 12:15 AM ET
+  assert.equal(T.clipDay("2026-12-01T14:29:00Z"),"2026-11-30");  // Tue 9:29 AM ET
+  assert.equal(T.clipDay("2026-12-01T14:30:00Z"),"2026-12-01");  // Tue 9:30 AM ET
+  assert.equal(T.clipDay("2026-11-30T13:00:00Z"),"2026-11-27");  // Mon 8 AM ET looks back to Friday
+  assert.equal(T.clipDay("2026-11-28T18:00:00Z"),"2026-11-27");  // Saturday
 });

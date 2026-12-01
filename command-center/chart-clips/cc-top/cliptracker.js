@@ -11,8 +11,9 @@ const isTradingDay=day=>CS.isWeekday(day)&&!HOLIDAYS.has(day);
 const prevDay=day=>{const x=new Date(day+"T12:00:00Z");x.setUTCDate(x.getUTCDate()-1);return x.toISOString().slice(0,10)};
 // The clip room: the top-up keeps 6:00 PM to 11:59 PM ET free for the clipper (Buffer pacing quiet hours).
 function inClipRoom(iso){const p=CS.etParts(iso);return isTradingDay(p.day)&&p.min>=ROOM_START&&p.min<=ROOM_END}
-function ctx(day,now,buffer){return {day,now,buffer,endMin:ROOM_END}}
-function clipDay(nowIso){let d=CS.etDay(nowIso);while(!isTradingDay(d))d=prevDay(d);return d}
+function ctx(day,now,buffer,run){return {day,now,buffer,endMin:ROOM_END,skipOk:!!run&&String(run.status||"").toLowerCase()==="done"&&!String(run.message||"").trim()}}
+// the card stays on a trading day until the next session opens (9:30 AM ET), so the evening's result is still there at night
+function clipDay(nowIso){const p=CS.etParts(nowIso);let d=p.day;if(isTradingDay(d)&&p.min<9*60+30)d=prevDay(d);while(!isTradingDay(d))d=prevDay(d);return d}
 function recentDays(day,n){const out=[];let d=day;while(out.length<n){if(isTradingDay(d))out.unshift(d);d=prevDay(d)}return out}
 function reportedIds(run){const s=new Set();for(const c of (run&&run.clips)||[])for(const id of Object.values(c.posts||{}))if(id)s.add(id);return s}
 function pickPosts(posts,day,run){const ids=reportedIds(run);return (posts||[]).filter(p=>ids.has(p.id)||(CS.etDay(p.dueAt)===day&&inClipRoom(p.dueAt)))}
@@ -34,12 +35,12 @@ function jobLine(run,day,nowIso){
   return {word,text:(st==="queued"?"Queued":"Working")+(msg?" · "+msg:"")};
 }
 function dayStatus(posts,run,day,nowIso,buffer){
-  const c=ctx(day,nowIso,buffer),clips=CS.groupClips(pickPosts(posts,day,run),run);
+  const c=ctx(day,nowIso,buffer,run),clips=CS.groupClips(pickPosts(posts,day,run),run);
   const creation=CS.creationWord(run,{now:nowIso});
   const channels=CS.CHANNELS.map(ch=>({ch,...CS.channelSummary(clips,ch,c)}));
   const rows=clips.map(k=>({id:k.id,title:k.title,dueAt:k.dueAt,grade:(k.report&&k.report.grade)||"",tickers:k.tickers,words:Object.fromEntries(CS.CHANNELS.map(ch=>[ch,CS.channelWord(k,ch,c)]))}))
     .sort((a,b)=>(Date.parse(a.dueAt||"")||Infinity)-(Date.parse(b.dueAt||"")||Infinity));
-  return {day,creation,made:run&&run.clips?run.clips.length:null,channels,rows,word:dayWord(creation,channels.map(x=>x.word)),job:jobLine(run,day,nowIso)};
+  return {day,creation,made:run&&run.clips?run.clips.length:null,channels,rows,word:dayWord(creation,channels.filter(x=>!x.none).map(x=>x.word)),job:jobLine(run,day,nowIso)};
 }
 const api={inClipRoom,ctx,clipDay,recentDays,pickPosts,dayWord,jobLine,dayStatus,isTradingDay};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.ClipTracker=api;
