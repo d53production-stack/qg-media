@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-01",
+ "clips": [
+  {
+   "id": "01_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-01/01_call.mp4",
+   "name": "SPX 7400 Draw Called at 09.32, Tagged by 09.59 - Dec 1.mp4"
+  },
+  {
+   "id": "02_miss",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-01/02_miss.mp4",
+   "name": "SPX Bull Read Missed at 10.00, 46 Points the Other Way - Dec 1.mp4"
+  },
+  {
+   "id": "03_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-01/03_call.mp4",
+   "name": "SPX Pinned Under the 7405-7415 Walls After the 11.30 Read - Dec 1.mp4"
+  }
+ ]
+}
