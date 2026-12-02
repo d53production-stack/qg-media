@@ -550,10 +550,10 @@
         }
       ],
       "caption": "Roll or flip?\n\nA roll is the primary moving to a new strike on the same side of spot. A flip is the primary crossing to the other side. One move is a tease, two in the same direction is a trend.\nSave this for the next time the primary moves.\n\nGet 50% off QuantGeeks with code: QUANT. Link in bio.\n\nNot investment advice.\n\n#GEX #OptionsFlow #0DTE #SPX #TradingEducation #QuantGeeks",
-      "status": "ready",
-      "buffer_post_id": null,
-      "queued_at": null,
-      "due_at": null,
+      "status": "queued",
+      "buffer_post_id": "6b103dfbd6a04e456addfc5a",
+      "queued_at": "2026-12-02",
+      "due_at": "2026-12-03T06:42:00-08:00",
       "posted_at": null
     },
     {
@@ -593,11 +593,11 @@
         }
       ],
       "caption": "Size isn't the story. Change is.\n\nWhen price presses on a level, ask one thing: is it getting bigger or smaller? A level that weakens on each test is likely to break. One that grows on each test is likely to hold.\nRead the chip, not just the color.\n\nGet 50% off QuantGeeks with code: QUANT. Link in bio.\n\nNot investment advice.\n\n#GEX #OptionsFlow #0DTE #SPX #TradingEducation #QuantGeeks",
-      "status": "queued",
+      "status": "posted",
       "buffer_post_id": "6b0eec52dadbfb8ee9222efd",
       "queued_at": "2026-12-01",
       "due_at": "2026-12-02T06:41:00-08:00",
-      "posted_at": null
+      "posted_at": "2026-12-02T14:41:00.000Z"
     },
     {
       "slug": "12-session-clock",
