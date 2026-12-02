@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-02",
+ "clips": [
+  {
+   "id": "01_open",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-02/01_open.mp4",
+   "name": "SPX Pre-Open Read Mapped the 7425 Magnet, 45-Point Rally - Dec 2.mp4"
+  },
+  {
+   "id": "02_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-02/02_call.mp4",
+   "name": "SPX 7400-7410 Box Called at 11.30, Held for 30 Minutes - Dec 2.mp4"
+  },
+  {
+   "id": "03_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-02/03_call.mp4",
+   "name": "SPX 7405-7425 Pin Called at 14.30, Held 79 Minutes - Dec 2.mp4"
+  }
+ ]
+}
