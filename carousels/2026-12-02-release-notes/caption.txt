@@ -1,0 +1,11 @@
+What's new on QuantGeeks.
+
+1/ Eight new names: TLT, SLV, SMH, DIA, ANT, NBIS, DELL and BE. Options history from Oct 1, price charts back to 2017 (or to the day each one listed).
+
+2/ After the bell and through the night: SPX & VIX gamma levels now update 4–5 pm ET and 8:15 pm–9:25 am ET. Overnight SPX candles (drawn hollow, marked ≈), plus a new Match candles switch.
+
+3/ The SPX heatmap now runs behind the overnight candles. SPY & QQQ show heat for the 7:30 am premarket and the 4:00–4:15 pm tail.
+
+Market data and analytics, not investment advice.
+
+#GEX #gammaexposure #SPX #options #daytrading
