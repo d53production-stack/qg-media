@@ -74,7 +74,7 @@ test("channel summary counts against however many clips the day has", ()=>{
   const ps=[1,2,3].map(i=>post({channel:"tiktok",text:"SPX clip "+i,status:i===3?"error":"sent"}));
   const g=S.groupClips(ps,null);
   const s=S.channelSummary(g,"tiktok",{now:"2026-11-10T03:00:00Z",day:"2026-11-09",buffer:"live"});
-  assert.deepEqual(s,{total:3,count:3,confirmed:2,pending:0,failed:1,unknown:0,missing:0,word:"failed"});
+  assert.deepEqual(s,{total:3,count:3,confirmed:2,pending:0,failed:1,unknown:0,skipped:0,missing:0,none:false,word:"failed"});
 });
 
 test("summary word: all sent = confirmed, any queued = pending, Buffer down = unknown", ()=>{
