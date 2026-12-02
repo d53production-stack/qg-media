@@ -916,7 +916,8 @@
   "2026-11-04-webinar-part10": {
    "addedAt": "2026-11-06T01:48:53+00:00",
    "bytes": 15823544,
-   "file": "posted/2026-11-04-webinar-part10.mp4",
+   "deletedAt": "2026-12-02T21:48:34Z",
+   "file": null,
    "postedAt": "2026-11-25T19:49:59Z",
    "zip": "send-to-buffer page"
   },
