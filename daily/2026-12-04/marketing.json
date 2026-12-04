@@ -1,0 +1,20 @@
+{
+ "day": "2026-12-04",
+ "clips": [
+  {
+   "id": "01_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-04/01_call.mp4",
+   "name": "SPX 7300 Test Called at 10.00, 30 Points Lower - Dec 4.mp4"
+  },
+  {
+   "id": "03_bounce",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-04/03_bounce.mp4",
+   "name": "SPX Bounce Capped Under 7340, 49 Points Lower - Dec 4.mp4"
+  },
+  {
+   "id": "05_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-04/05_call.mp4",
+   "name": "SPX 7280 Break Called at 15.00, Down to 7269 - Dec 4.mp4"
+  }
+ ]
+}
