@@ -675,11 +675,11 @@
         }
       ],
       "caption": "One book can mislead. Three rarely do.\n\nRead SPX, SPY and QQQ together: 3 of 3 agreeing is conviction, 2 of 3 is tradable, mixed is chop. Compare node sizes inside one book only, never across.\nSave this for your next board read.\n\nGet 50% off QuantGeeks with code: QUANT. Link in bio.\n\nNot investment advice.\n\n#GEX #OptionsFlow #0DTE #SPX #TradingEducation #QuantGeeks",
-      "status": "queued",
+      "status": "posted",
       "buffer_post_id": "6b1319b7d295acd33834d0e1",
       "queued_at": "2026-12-04",
       "due_at": "2026-12-05T11:07:00-08:00",
-      "posted_at": null
+      "posted_at": "2026-12-05T19:07:00.000Z"
     },
     {
       "slug": "14-proximity",
@@ -718,10 +718,10 @@
         }
       ],
       "caption": "The biggest node isn't the next one.\n\nSize is half of weight, distance is the other. The far primary is the North Star for the session, but the nearest node of size is what price has to deal with first.\nSave this one.\n\nGet 50% off QuantGeeks with code: QUANT. Link in bio.\n\nNot investment advice.\n\n#GEX #OptionsFlow #0DTE #SPX #TradingEducation #QuantGeeks",
-      "status": "ready",
-      "buffer_post_id": null,
-      "queued_at": null,
-      "due_at": null,
+      "status": "queued",
+      "buffer_post_id": "6b146a58b4760ec00e0d8507",
+      "queued_at": "2026-12-05",
+      "due_at": "2026-12-06T11:08:00-08:00",
       "posted_at": null
     }
   ]
