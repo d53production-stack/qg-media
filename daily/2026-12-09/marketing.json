@@ -1,0 +1,30 @@
+{
+ "day": "2026-12-09",
+ "clips": [
+  {
+   "id": "01_open",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-09/01_open.mp4",
+   "name": "SPX Holds Above 7230 and Runs 45 Points at the Open - Dec 9.mp4"
+  },
+  {
+   "id": "02_miss",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-09/02_miss.mp4",
+   "name": "SPX Bull Read Missed at 10.00, 45 Points the Other Way - Dec 9.mp4"
+  },
+  {
+   "id": "04_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-09/04_call.mp4",
+   "name": "SPX Bear Read at 14.00 Hits, 66 Points Lower - Dec 9.mp4"
+  },
+  {
+   "id": "05_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-09/05_call.mp4",
+   "name": "SPX Rejected at 7230, 76 Points Lower After the 15.00 Read - Dec 9.mp4"
+  },
+  {
+   "id": "06_close",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-09/06_close.mp4",
+   "name": "SPX Squeezes 32 Points Into the Bell After the 15.51 Read - Dec 9.mp4"
+  }
+ ]
+}
