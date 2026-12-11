@@ -875,7 +875,8 @@
   "2026-11-04-power-hour-part4": {
    "addedAt": "2026-11-16T05:31:36+00:00",
    "bytes": 15145981,
-   "file": "posted/2026-11-04-power-hour-part4.mp4",
+   "deletedAt": "2026-12-11T15:48:39Z",
+   "file": null,
    "postedAt": "2026-12-04T12:04:50Z",
    "zip": "mac studio copy"
   },
@@ -1105,7 +1106,8 @@
   "2026-11-17-webinar-part3": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 13490393,
-   "file": "2026-11-17-webinar-part3.mp4",
+   "file": "posted/2026-11-17-webinar-part3.mp4",
+   "postedAt": "2026-12-11T15:48:39Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part4": {
@@ -1118,19 +1120,22 @@
   "2026-11-17-webinar-part9": {
    "addedAt": "2026-11-24T16:18:03+00:00",
    "bytes": 24210346,
-   "file": "2026-11-17-webinar-part9.mp4",
+   "file": "posted/2026-11-17-webinar-part9.mp4",
+   "postedAt": "2026-12-11T15:48:39Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part1": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 8414294,
-   "file": "2026-11-19-webinar-part1.mp4",
+   "file": "posted/2026-11-19-webinar-part1.mp4",
+   "postedAt": "2026-12-11T15:48:39Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part2": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 14049977,
-   "file": "2026-11-19-webinar-part2.mp4",
+   "file": "posted/2026-11-19-webinar-part2.mp4",
+   "postedAt": "2026-12-11T15:48:39Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part3": {
@@ -1143,13 +1148,15 @@
   "2026-11-19-webinar-part4": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 13614927,
-   "file": "2026-11-19-webinar-part4.mp4",
+   "file": "posted/2026-11-19-webinar-part4.mp4",
+   "postedAt": "2026-12-11T15:48:39Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part5": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 10946461,
-   "file": "2026-11-19-webinar-part5.mp4",
+   "file": "posted/2026-11-19-webinar-part5.mp4",
+   "postedAt": "2026-12-11T15:48:39Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part6": {
@@ -1163,14 +1170,16 @@
   "2026-11-19-webinar-part7": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 23386426,
-   "file": "posted/2026-11-19-webinar-part7.mp4",
+   "deletedAt": "2026-12-11T15:48:39Z",
+   "file": null,
    "postedAt": "2026-12-04T13:48:24Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part8": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 14365621,
-   "file": "2026-11-19-webinar-part8.mp4",
+   "file": "posted/2026-11-19-webinar-part8.mp4",
+   "postedAt": "2026-12-11T15:48:39Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part9": {
