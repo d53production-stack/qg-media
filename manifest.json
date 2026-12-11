@@ -770,7 +770,8 @@
   "2026-11-02-webinar-part1": {
    "addedAt": "2026-11-15T00:34:25+00:00",
    "bytes": 17968235,
-   "file": "2026-11-02-webinar-part1.mp4",
+   "file": "posted/2026-11-02-webinar-part1.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac-studio Movies (studio cleared Nov 12)"
   },
   "2026-11-02-webinar-part10": {
@@ -794,13 +795,15 @@
   "2026-11-02-webinar-part2": {
    "addedAt": "2026-11-15T00:34:25+00:00",
    "bytes": 15303232,
-   "file": "2026-11-02-webinar-part2.mp4",
+   "file": "posted/2026-11-02-webinar-part2.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac-studio Movies (studio cleared Nov 12)"
   },
   "2026-11-02-webinar-part3": {
    "addedAt": "2026-11-15T00:34:25+00:00",
    "bytes": 19146386,
-   "file": "2026-11-02-webinar-part3.mp4",
+   "file": "posted/2026-11-02-webinar-part3.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac-studio Movies (studio cleared Nov 12)"
   },
   "2026-11-02-webinar-part4": {
@@ -879,25 +882,29 @@
   "2026-11-04-power-hour-part5": {
    "addedAt": "2026-11-16T05:35:57+00:00",
    "bytes": 12805661,
-   "file": "2026-11-04-power-hour-part5.mp4",
+   "file": "posted/2026-11-04-power-hour-part5.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac studio copy"
   },
   "2026-11-04-power-hour-part6": {
    "addedAt": "2026-11-16T05:35:57+00:00",
    "bytes": 6315850,
-   "file": "2026-11-04-power-hour-part6.mp4",
+   "file": "posted/2026-11-04-power-hour-part6.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac studio copy"
   },
   "2026-11-04-power-hour-part7": {
    "addedAt": "2026-11-16T05:35:57+00:00",
    "bytes": 12005265,
-   "file": "2026-11-04-power-hour-part7.mp4",
+   "file": "posted/2026-11-04-power-hour-part7.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac studio copy"
   },
   "2026-11-04-power-hour-part8": {
    "addedAt": "2026-11-16T05:35:57+00:00",
    "bytes": 12689332,
-   "file": "2026-11-04-power-hour-part8.mp4",
+   "file": "posted/2026-11-04-power-hour-part8.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac studio copy"
   },
   "2026-11-04-power-hour-part9": {
@@ -957,7 +964,8 @@
   "2026-11-04-webinar-part5": {
    "addedAt": "2026-11-16T05:35:56+00:00",
    "bytes": 15249007,
-   "file": "2026-11-04-webinar-part5.mp4",
+   "file": "posted/2026-11-04-webinar-part5.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac studio copy"
   },
   "2026-11-04-webinar-part6": {
@@ -971,7 +979,8 @@
   "2026-11-04-webinar-part7": {
    "addedAt": "2026-11-16T05:35:56+00:00",
    "bytes": 16788507,
-   "file": "2026-11-04-webinar-part7.mp4",
+   "file": "posted/2026-11-04-webinar-part7.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac studio copy"
   },
   "2026-11-04-webinar-part8": {
@@ -985,7 +994,8 @@
   "2026-11-04-webinar-part9": {
    "addedAt": "2026-11-16T05:35:57+00:00",
    "bytes": 15766448,
-   "file": "2026-11-04-webinar-part9.mp4",
+   "file": "posted/2026-11-04-webinar-part9.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "mac studio copy"
   },
   "2026-11-05-webinar-part1": {
@@ -1053,37 +1063,43 @@
   "2026-11-17-webinar-part11": {
    "addedAt": "2026-11-24T16:18:03+00:00",
    "bytes": 10617067,
-   "file": "2026-11-17-webinar-part11.mp4",
+   "file": "posted/2026-11-17-webinar-part11.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part15": {
    "addedAt": "2026-11-24T16:19:29+00:00",
    "bytes": 14434384,
-   "file": "2026-11-17-webinar-part15.mp4",
+   "file": "posted/2026-11-17-webinar-part15.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part17": {
    "addedAt": "2026-11-24T16:19:29+00:00",
    "bytes": 18955586,
-   "file": "2026-11-17-webinar-part17.mp4",
+   "file": "posted/2026-11-17-webinar-part17.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part19": {
    "addedAt": "2026-11-24T16:19:29+00:00",
    "bytes": 16911228,
-   "file": "2026-11-17-webinar-part19.mp4",
+   "file": "posted/2026-11-17-webinar-part19.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part2": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 15977457,
-   "file": "2026-11-17-webinar-part2.mp4",
+   "file": "posted/2026-11-17-webinar-part2.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part20": {
    "addedAt": "2026-11-24T16:19:29+00:00",
    "bytes": 19437406,
-   "file": "2026-11-17-webinar-part20.mp4",
+   "file": "posted/2026-11-17-webinar-part20.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part3": {
@@ -1095,7 +1111,8 @@
   "2026-11-17-webinar-part4": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 9972995,
-   "file": "2026-11-17-webinar-part4.mp4",
+   "file": "posted/2026-11-17-webinar-part4.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-17-webinar-part9": {
@@ -1119,7 +1136,8 @@
   "2026-11-19-webinar-part3": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 9690717,
-   "file": "2026-11-19-webinar-part3.mp4",
+   "file": "posted/2026-11-19-webinar-part3.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "2026-11-19-webinar-part4": {
@@ -1137,7 +1155,8 @@
   "2026-11-19-webinar-part6": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 12365162,
-   "file": "posted/2026-11-19-webinar-part6.mp4",
+   "deletedAt": "2026-12-11T12:04:03Z",
+   "file": null,
    "postedAt": "2026-12-03T17:48:40Z",
    "zip": "send-to-buffer page"
   },
@@ -1157,7 +1176,8 @@
   "2026-11-19-webinar-part9": {
    "addedAt": "2026-11-24T16:14:36+00:00",
    "bytes": 10863120,
-   "file": "2026-11-19-webinar-part9.mp4",
+   "file": "posted/2026-11-19-webinar-part9.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "cc-follows-account-h": {
@@ -1441,7 +1461,8 @@
   "rtb-badge-mixed-v": {
    "addedAt": "2026-10-21T05:08:08+00:00",
    "bytes": 6364058,
-   "file": "rtb-badge-mixed-v.mp4",
+   "file": "posted/rtb-badge-mixed-v.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "rtb-badge-pin-v": {
@@ -1541,7 +1562,8 @@
   "rtb-myth-single-chip-v": {
    "addedAt": "2026-10-21T05:08:08+00:00",
    "bytes": 6167260,
-   "file": "rtb-myth-single-chip-v.mp4",
+   "file": "posted/rtb-myth-single-chip-v.mp4",
+   "postedAt": "2026-12-11T12:04:03Z",
    "zip": "send-to-buffer page"
   },
   "rtb-myth-spike-h": {
