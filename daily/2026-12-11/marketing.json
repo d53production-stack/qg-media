@@ -1,0 +1,30 @@
+{
+ "day": "2026-12-11",
+ "clips": [
+  {
+   "id": "01_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-11/01_call.mp4",
+   "name": "SPX Bear Read at 09.32, 41 Points Lower by 10.00 - Dec 11.mp4"
+  },
+  {
+   "id": "02_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-11/02_call.mp4",
+   "name": "SPX Clears the 7100 Line and Runs to 7125 - Dec 11.mp4"
+  },
+  {
+   "id": "03_miss",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-11/03_miss.mp4",
+   "name": "SPX Bear Read Missed at 10.00, 94 Points the Other Way - Dec 11.mp4"
+  },
+  {
+   "id": "05_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-11/05_call.mp4",
+   "name": "SPX Bear Read at 14.30 Hits, 30 Points Lower - Dec 11.mp4"
+  },
+  {
+   "id": "06_close",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-11/06_close.mp4",
+   "name": "SPX No Pin Into the Bell, 16 Points Lower After the 15.47 Read - Dec 11.mp4"
+  }
+ ]
+}
