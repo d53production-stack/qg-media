@@ -1,0 +1,25 @@
+{
+ "day": "2026-12-14",
+ "clips": [
+  {
+   "id": "02_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-14/02_call.mp4",
+   "name": "SPX Bull Read at 10.00 Hits, 19 Points Higher - Dec 14.mp4"
+  },
+  {
+   "id": "03_call",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-14/03_call.mp4",
+   "name": "SPX 7085 Shelf Break Called at 11.30, 73 Points Lower - Dec 14.mp4"
+  },
+  {
+   "id": "05_trend",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-14/05_trend.mp4",
+   "name": "SPX 7030 Hub Break Called at 15.00, 26 Points Lower - Dec 14.mp4"
+  },
+  {
+   "id": "06_close",
+   "url": "https://raw.githubusercontent.com/d53production-stack/qg-media/main/daily/2026-12-14/06_close.mp4",
+   "name": "SPX 7010 Break Into the Bell, 25 Points Lower - Dec 14.mp4"
+  }
+ ]
+}
