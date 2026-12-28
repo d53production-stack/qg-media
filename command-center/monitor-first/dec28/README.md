@@ -11,3 +11,9 @@ New on Today:
 
 Preview artifact (snapshot data, nothing saves): https://claude.ai/artifact/SY8TaLeLsUBBCDsLsntY5w
 Review list: https://claude.ai/artifact/4LWfZRi7ZEFziahoTvB7Td
+
+## Live, 2026-12-28 04:43Z
+Matt said go on the call. Live Command Center is now version 1798433010-e9df (patch.py over 1796192546-3d24, capabilities unchanged).
+Backups in project files command-center/monitor-first/dec28-golive/: before-1796192546-3d24.html (republish to roll back) and
+tasks-before-2026-12-28T0443Z.jsonl (all 117 task docs with versions). task-plan.json applied: 13 deleted, 11 set active:false,
+7 patched, 13 added. Live tasks matched the preview fixture afterwards (117 docs).
