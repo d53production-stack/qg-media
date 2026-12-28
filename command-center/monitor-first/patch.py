@@ -56,6 +56,7 @@ rep('''      <div id="brief"></div>
         <div id="br-air"></div><div class="bcard" id="bc-air" hidden><div id="air"></div></div>
         <div id="br-tasks"></div>
       </div>
+      <div id="weekstrip"></div>
 ''')
 rep('''      <div id="glance"></div>
       <div class="bstrip" id="bstrip" hidden></div>
@@ -99,7 +100,8 @@ rep('''let now=etNow();
 const M=window.Monitor;
 const MON_DEFAULT={copyCron:"CRON_TZ=America/Los_Angeles 58 3-15/2 * * *",briefAmCron:"CRON_TZ=America/Los_Angeles 47 5 * * *",briefPmCron:"CRON_TZ=America/Los_Angeles 12 20 * * *",archiveAfterDays:7,
   earlyCloses:{"2026-11-27":"13:00","2026-12-24":"13:00","2027-11-26":"13:00"},
-  covered:{"shorts.daily.clips":{by:"Chart clipper",check:"clips"},"content.evergreen":{by:"Buffer top-up",check:"posts"},"daily.recap.post":{by:"GEEKRECORDER auto-post",check:"xpost"}}};
+  covered:{"shorts.daily.clips":{by:"Chart clipper",check:"clips"},"content.evergreen":{by:"Buffer top-up",check:"posts"},"daily.recap.post":{by:"GEEKRECORDER auto-post",check:"xpost"}},
+  weekTargets:{instagram:[4,5,5,5,5,5,4],youtube:[2,2,2,2,2,2,2]},comingDays:7};
 function mon(k){const m=S.monitor;return m&&m[k]!=null?m[k]:MON_DEFAULT[k]}
 ''')
 

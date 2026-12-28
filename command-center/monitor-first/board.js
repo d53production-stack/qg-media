@@ -71,14 +71,44 @@ function renderBoard(){
   const s=M.boardSummary(rows.map(r=>r.word)),needs=S._needs||0;
   const head=s.failed?`<b class="bad">${s.failed} FAILED</b>`:s.unknown?`<b class="dim">${s.unknown} UNKNOWN</b>`:s.pending?`<b class="ok">ON TRACK</b>`:`<b class="ok">ALL CONFIRMED</b>`;
   const parts=[["confirmed",s.confirmed],["pending",s.pending],["unknown",s.failed?s.unknown:0]].filter(x=>x[1]).map(x=>`${x[1]} ${x[0]}`);
+  renderWeekStrip();
   $("sumline").innerHTML=`${head}<span>${esc(parts.join(" · "))}</span>${S.ready.tasks?`<span class="${needs?"need":""}">${needs?needs+" need"+(needs>1?"":"s")+" you":"nothing needs you"}</span>`:""}`;
 }
+/* This week: one column per day (Mon..Sun), Instagram and YouTube posts in Buffer against that day's target (settings/monitor weekTargets) */
+const WK_AB={instagram:"IG",youtube:"YT"};
+function renderWeekStrip(){
+  const el=$("weekstrip");if(!el)return;
+  const LB=LIVE.buffer,live=LB.state==="live",tg=mon("weekTargets")||{},nowMs=Date.now();
+  const dow=new Date(now.key+"T12:00:00Z").getUTCDay(),monK=addDays(now.key,-((dow+6)%7));
+  const days=[...Array(7)].map((_,i)=>addDays(monK,i));
+  const cells=days.map(k=>{
+    const d=M.weekDay(live?LB.posts:null,k,tg,nowMs,now.key),pwd=new Date(k+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"short",timeZone:"UTC"}).toUpperCase();
+    const chs=Object.keys(WK_AB).filter(c=>d.byCh[c]).map(c=>{const x=d.byCh[c],n=x.sent+x.queued;return `<span class="pwc${x.failed?" bad":x.gap?" gap":""}"><i>${WK_AB[c]}</i><b>${n}</b><small>/${x.target}</small></span>`}).join("");
+    const note=d.word==="unknown"?"not read":d.word==="failed"?(Object.values(d.byCh).some(x=>x.failed)?"failed":"short"):d.gap?d.gap+" to fill":d.word==="confirmed"?"all out":"queued";
+    return `<li class="pwd ${d.word}${k===now.key?" today":""}"><div class="pwh"><span>${pwd}</span><span>${esc(k.slice(5).replace("-","/"))}</span></div>${chs}<div class="pwn">${esc(note)}</div></li>`;
+  }).join("");
+  const sub=live?"Buffer, read live · count = sent + queued / goal":LB.state==="loading"?"Checking Buffer":"Buffer not read · counts unknown";
+  el.innerHTML=`<div class="group pwk"><div class="ghead"><span>Posts this week</span><button type="button" class="lnk" data-tab="calendar">FULL LIST &rsaquo;</button></div><ol class="pwks">${cells}</ol><div class="pwsub">${esc(sub)}</div></div>`;
+}
 function archivedTasks(){return [...S.tasks.values()].filter(t=>(!t.area||t.area==="work")&&M.isArchived(t,now.key,mon("archiveAfterDays"))).sort((a,b)=>a.due<b.due?1:-1)}
+/* Coming up: one-offs dated in the next few days, so the week's to-dos are visible before their day */
+function comingHTML(){
+  const n=mon("comingDays")||7,end=addDays(now.key,n);
+  const list=[...S.tasks.values()].filter(t=>t.kind==="oneoff"&&!t.done&&(!t.area||t.area==="work")&&t.due&&t.due>now.key&&t.due<=end).sort((a,b)=>a.due<b.due?-1:a.due>b.due?1:String(a.time||"99").localeCompare(String(b.time||"99")));
+  if(!list.length)return "";
+  const day=k=>new Date(k+"T12:00:00Z").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric",timeZone:"UTC"}).toUpperCase();
+  let last="",rows="";
+  for(const t of list){
+    if(t.due!==last){rows+=`<li class="cday">${esc(day(t.due))}</li>`;last=t.due}
+    rows+=`<li class="crow"><span class="t">${esc(t.title)}</span><span class="m">${t.time?esc(fmtTime(t.time))+" ET":""}${t.group?`<i>${esc(t.group)}</i>`:""}</span></li>`;
+  }
+  return `<details class="group grp" data-g="Coming"${gOpen("Coming",true)?" open":""}><summary><div class="ghead"><span>Coming up · next ${esc(n)} days</span><span>${list.length}</span></div></summary><ul class="list clist">${rows}</ul></details>`;
+}
 function renderToday(){
   if(!S.ready.tasks)return;
   const items=todayItems(),rows=S._board=boardRows(),alerts=boardAlerts(rows);
   const rank=i=>i.t.asap?0:i.t.assignedBy?1:i.t.group==="Waiting on you"?2:3;
-  const ones=items.filter(i=>i.t.kind==="oneoff"&&!i.done).sort((a,b)=>rank(a)-rank(b)||((a.t.due||"9")<(b.t.due||"9")?-1:1));
+  const ones=items.filter(i=>i.t.kind==="oneoff"&&!i.done).sort((a,b)=>rank(a)-rank(b)||((a.t.order||0)-(b.t.order||0))||((a.t.due||"9")<(b.t.due||"9")?-1:1));
   const daily=items.filter(i=>i.t.kind==="recurring"&&!i.t.auto),dOpen=daily.filter(i=>!i.done);
   const finished=items.filter(i=>i.done&&!i.t.auto).sort((a,b)=>((b.rec&&b.rec.at)||"")<((a.rec&&a.rec.at)||"")?-1:1);
   S._needs=alerts.filter(a=>!a.info).length+ones.length;S._alerts=alerts.filter(a=>!a.info).length;
@@ -86,6 +116,7 @@ function renderToday(){
   const needN=alerts.length+ones.length;
   $("today").innerHTML=eodHTML(ones.concat(dOpen))
     +`<div class="group" id="needs"><div class="ghead"><span>Needs you</span><span>${needN}</span></div>${aHTML}${ones.length?`<ul class="list">${ones.map(i=>rowHTML(i,"today")).join("")}</ul>`:""}${needN?"":`<div class="empty" style="margin-top:0">Nothing needs you right now. The board above is the day.</div>`}</div>`
+    +comingHTML()
     +(daily.length?`<details class="group grp" data-g="Daily"${gOpen("Daily",dOpen.length>0)?" open":""}><summary><div class="ghead"><span>Daily, by hand</span><span>${daily.length-dOpen.length}/${daily.length}</span></div></summary><ul class="list">${dOpen.concat(daily.filter(i=>i.done)).map(i=>rowHTML(i,"today")).join("")}</ul></details>`:"")
     +(finished.length?`<details class="group grp donegrp" data-g="__done"${gOpen("__done",false)?" open":""}><summary><div class="ghead"><span>Done today</span><span>${finished.length}</span></div></summary><ul class="list">${finished.map(i=>rowHTML(i,"today")).join("")}</ul></details>`:"")+remLine();
 }

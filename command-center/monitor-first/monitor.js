@@ -129,6 +129,27 @@ function postingSummary(posts,dayKey,nowMs){
   s.word=!s.total?"unknown":(s.failed||s.late)?"failed":s.queued?"pending":"confirmed";
   return s;
 }
+/* one day of the "This week" strip: per channel sent, queued, failed against that day's target (targets per channel, Sun..Sat).
+   confirmed = a past day whose sent posts meet every target; failed = an error, a post 15+ min late, or a past day short;
+   pending = today or later with nothing failed (gap says how many posts are still missing); unknown = Buffer not read */
+function weekDay(posts,dayKey,targets,nowMs,todayKey){
+  if(!Array.isArray(posts))return {word:"unknown",gap:0,byCh:{}};
+  const dow=new Date(dayKey+"T12:00:00Z").getUTCDay(),byCh={};
+  for(const c of Object.keys(targets||{}))byCh[c]={sent:0,queued:0,failed:0,target:(targets[c]||[])[dow]||0,gap:0};
+  for(const p of posts){
+    if(!p||p.day!==dayKey||!byCh[p.channel])continue;
+    const c=byCh[p.channel],st=String(p.status||"").toLowerCase();
+    if(st==="sent")c.sent++;
+    else if(st==="error"||st==="failed")c.failed++;
+    else if(p.dueAt&&nowMs>Date.parse(p.dueAt)+15*60e3)c.failed++;
+    else c.queued++;
+  }
+  let gap=0,failed=0,short=0;
+  for(const c of Object.values(byCh)){c.gap=Math.max(0,c.target-c.sent-c.queued);gap+=c.gap;failed+=c.failed;if(c.sent<c.target)short++}
+  const past=dayKey<todayKey;
+  const word=failed?"failed":past?(short?"failed":"confirmed"):"pending";
+  return {word,gap,byCh};
+}
 function boardSummary(words){
   const s={failed:0,unknown:0,pending:0,confirmed:0};
   for(const w of words||[])if(w in s)s[w]++;
@@ -137,6 +158,6 @@ function boardSummary(words){
 }
 function closeTime(key,early){return (early&&early[key])||"16:00"}
 
-const api={tzParts,tzInstant,addDays,parseCron,cronPrev,cronText,cronClock,feedState,briefState,isoWeek,deskCurrent,isArchived,collectPages,postingSummary,boardSummary,closeTime};
+const api={tzParts,tzInstant,addDays,parseCron,cronPrev,cronText,cronClock,feedState,briefState,isoWeek,deskCurrent,isArchived,collectPages,postingSummary,boardSummary,closeTime,weekDay};
 if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.Monitor=api;
 })(this);

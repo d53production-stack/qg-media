@@ -50,3 +50,34 @@
 .clc .pips i.skipped{background:transparent;border:1px dashed var(--surface)}
 .clc .chs i.skipped{opacity:.35;text-decoration:line-through}
 .banner .btn{margin-left:10px}
+
+/* Posts this week: seven day columns under the board */
+.pwk{margin:0 0 16px}
+.pwk .ghead .lnk{background:none;border:0;padding:0;font:inherit;color:var(--grey);letter-spacing:.14em;cursor:pointer}
+.pwk .ghead .lnk:hover{color:var(--white)}
+.pwks{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid var(--surface);background:var(--panel)}
+.pwd{padding:8px 8px 9px;display:flex;flex-direction:column;gap:4px;min-width:0;border-top:2px solid var(--grey)}
+.pwd+.pwd{border-left:1px solid var(--divider)}
+.pwd.confirmed{border-top-color:var(--green)}.pwd.pending{border-top-color:var(--white)}.pwd.failed{border-top-color:var(--rose);background:var(--rose-fill)}
+.pwd.today{background:var(--surface)}
+.pwh{display:flex;justify-content:space-between;gap:4px;font-size:10px;font-weight:700;letter-spacing:.12em;color:var(--grey)}
+.pwd.today .pwh span:first-child{color:var(--green)}
+.pwc{display:flex;align-items:baseline;gap:4px;font-variant-numeric:tabular-nums}
+.pwc i{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.1em;color:var(--grey);width:18px}
+.pwc b{font-family:var(--display);font-weight:400;font-size:22px;line-height:1}
+.pwc small{font-size:11px;color:var(--grey)}
+.pwc.gap b{color:var(--grey)}.pwc.bad b{color:var(--rose)}
+.pwn{font-size:10px;letter-spacing:.08em;color:var(--grey);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pwd.failed .pwn{color:var(--rose)}
+.pwsub{font-size:10px;letter-spacing:.1em;color:var(--grey);text-transform:uppercase;padding-top:6px}
+@media (max-width:520px){
+  .pwks{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .pwd:nth-child(5){border-left:0}
+  .pwd:nth-child(n+5){border-top-width:2px;box-shadow:inset 0 1px 0 var(--divider)}
+  .pwc b{font-size:20px}
+}
+/* Coming up: dated to-dos ahead of their day */
+.clist .cday{font-size:10px;font-weight:700;letter-spacing:.14em;color:var(--green);padding:12px 14px 4px}
+.clist .crow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:8px 14px;border-bottom:1px solid var(--divider);font-size:13px}
+.clist .crow .m{font-size:11px;color:var(--grey);display:flex;gap:8px;align-items:baseline}
+.clist .crow .m i{font-style:normal;letter-spacing:.08em;text-transform:uppercase;font-size:10px}

@@ -1,0 +1,22 @@
+{"remove":["buffer.drive-folder","week.2026-11-01.approve-desk-proposal","week.2026-11-15.carousels-go","week.2026-11-15.clip-story-rule","week.2026-11-15.console-recorder-check","week.2026-11-15.offer-pick","week.2026-11-16.watch-buffer-sender","week.2026-11-16.webinar-highlight-1116","week.2026-11-18.webinar-highlight-1118","week.2026-11-20.webinar-highlight-1119","week.2026-11-17.console-screens","week.2026-11-22.thanksgiving-slots"],
+"deactivate":["auto.buffer.tiktok","auto.buffer.topup","content.evergreen","shorts.daily.clips","platforms.check","scheduler.analytics.screens","scheduler.sunday.reschedule"],
+"patch":{
+ "week.2026-11-15.merge-pr34":{"due":"2027-01-02","group":"After the trip","notes":"Still open on GitHub (checked Dec 28)."},
+ "chuy.create-a-posting-schedule-system-for-information":{"order":0,"notes":"Top of Chuy's list. In progress in Automated Informational Graphics."},
+ "chuy.engagement-funnel-strategy-planning-comment-and-":{"order":1,"notes":"In progress in QG DM Funnel (funnel videos, LinkDM)."},
+ "chuy.12-16-webinar-highlights":{"order":2},
+ "chuy.broker-trading-on-qg-graphics":{"order":3}},
+"add":[
+ {"id":"trip.approve-funnel","kind":"oneoff","title":"Approve the first funnel videos so Monday's 7:30 AM PT spot isn't empty","due":"2026-12-28","asap":true,"group":"Trip week","done":false,"notes":"Trip week schedule: https://claude.ai/artifact/WtwXke2K2SSAHAYYRaGw3M"},
+ {"id":"trip.info-pick","kind":"oneoff","title":"Pick 3 informational videos for YouTube 3 PM PT (Mon, Tue, Wed)","due":"2026-12-28","group":"Trip week","done":false},
+ {"id":"trip.highlights-check","kind":"oneoff","title":"Check the Dec 2 and Dec 7 highlight re-renders (4 needed, Thu to Sun)","due":"2026-12-28","group":"Trip week","done":false},
+ {"id":"trip.graphics","kind":"oneoff","title":"Graphics G1 to G4: lift the Dec 14 pause, or swap in 4 more informational videos","due":"2026-12-28","group":"Trip week","done":false},
+ {"id":"trip.linkdm","kind":"oneoff","title":"Add each funnel video to LinkDM once it's scheduled (F1 to F14 tick list)","due":"2026-12-28","group":"Trip week","done":false},
+ {"id":"trip.d2d.2026-12-29","kind":"oneoff","title":"Finish the 11 AM PT day-to-day post from Monday's trades","due":"2026-12-29","time":"13:00","group":"Trip week","done":false},
+ {"id":"trip.d2d.2026-12-30","kind":"oneoff","title":"Finish the 11 AM PT day-to-day post from Tuesday's trades","due":"2026-12-30","time":"13:00","group":"Trip week","done":false},
+ {"id":"trip.d2d.2026-12-31","kind":"oneoff","title":"Finish the 11 AM PT day-to-day post from Wednesday's trades","due":"2026-12-31","time":"13:00","group":"Trip week","done":false},
+ {"id":"trip.d2d.2027-01-01","kind":"oneoff","title":"Finish the 11 AM PT day-to-day post from Thursday's trades","due":"2027-01-01","time":"13:00","group":"Trip week","done":false},
+ {"id":"tiktok.restart-test","kind":"oneoff","title":"TikTok restart test: hand-post 1 original, 10 AM to 1 PM ET (20+ views means it's back)","due":"2027-01-02","group":"After the trip","done":false},
+ {"id":"trip.back","kind":"oneoff","title":"Back from the trip: look over trip week posts, then approve the Jan 4 week","due":"2027-01-02","group":"After the trip","done":false},
+ {"id":"weekly.approve-batch","kind":"recurring","title":"Approve next week's posts in one batch","cadence":{"type":"weekly","days":[0]},"time":"19:00","auto":false,"group":"Sunday","trackFrom":"2027-01-03"}
+]}
