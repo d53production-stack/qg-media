@@ -9,6 +9,8 @@ Turns one proof screenshot (a leaderboard, a payout, a tweet) into the full Quan
 
 It follows the promo playbook and the Lucid promo design rules in qg-command (`reference/promo-playbook`, `reference/lucid-promo-design-rules`): the proof is shown whole and never cropped, retouched or upscaled; only glow outlines, tags and dimming (no darker than 60%) go on top; QuantGeeks appears only outside the proof, as the tool the trader uses; the logo is the official `Quant Geeks-Logo-v2.svg` in `assets/`.
 
+Every word on the post (kicker, headline, sign-off, offer, disclaimer) follows the QuantGeeks copy rules in qg-command, `reference/copy-rules/README.md`: one page with the approved taglines, words to use and avoid, and the current offer. For the frame around the proof, the house look is `reference/promo-style-v6`.
+
 ## Make a new post
 
 1. Copy `posts/2026-10-bricks-lucid/` to a new folder, for example `posts/2026-11-<who>-<platform>/`.
